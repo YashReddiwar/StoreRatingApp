@@ -1,4 +1,4 @@
-const pool = require("../db/db");
+const pool = require("../db/database");
 
 // Add Ratings
 async function addRatingsController(req, res) {

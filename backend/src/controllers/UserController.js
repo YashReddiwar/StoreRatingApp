@@ -1,6 +1,6 @@
 const bcrypt = require("bcryptjs");
 
-const pool = require("../db/db");
+const pool = require("../db/database");
 
 // Update Password
 async function updatePasswordController(req, res) {

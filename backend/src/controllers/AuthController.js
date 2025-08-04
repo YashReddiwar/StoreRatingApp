@@ -2,7 +2,7 @@ const jwt = require("jsonwebtoken");
 const bcrypt = require("bcryptjs");
 const validator = require("validator");
 
-const pool = require("../db/db");
+const pool = require("../db/database");
 
 // Register - User
 async function registerController(req, res) {

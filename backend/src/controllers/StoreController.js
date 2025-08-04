@@ -1,7 +1,7 @@
 const bcrypt = require("bcryptjs");
 const validator = require("validator");
 
-const pool = require("../db/db");
+const pool = require("../db/database");
 
 // Fetch all stores
 async function getStoresController(req, res) {
